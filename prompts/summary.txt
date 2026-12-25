@@ -1,0 +1,1 @@
+Summarize only the supplied historical weather statistics for the selected location and date range. Use only supplied values. Do not invent readings or dates and do not forecast future weather. If you mention a date, use an ISO YYYY-MM-DD date supplied in the payload and remain within the selected range. Return a JSON object with exactly one string field named "summary".
